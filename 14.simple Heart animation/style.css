@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+    padding:0px;
+    margin:0px;
+}
+
+body{
+    background-color: black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+   
+    height:100vh;
+}
+
+.grey-heart{
+    width:100px ;
+    background-color: rgb(226, 218, 218);
+    height:100px;
+    position: relative;
+    transform: rotate(-45deg);
+    
+}
+
+.grey-heart:before{
+    content:"";
+    background-color: rgb(226, 218, 218);
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    position: absolute;
+    top:-50px;
+    left:0px;
+   
+}
+.grey-heart:after{
+    content:"";
+    background-color: rgb(226, 218, 218);
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    position: absolute;
+    top:-50px;
+    top:0px;
+    left:50px;
+}
+
+.red-heart{
+    width:100px ;
+    background-color: rgb(161, 50, 65);
+    height:100px;
+    position: absolute;
+    transform: rotate(-45deg);
+    visibility: hidden;
+}
+
+.red-heart:before{
+    content:"";
+    background-color: rgb(161, 50, 65);
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    position: absolute;
+    top:-50px;
+    left:0px;
+   
+   
+}
+.red-heart:after{
+    content:"";
+    background-color: rgb(161, 50, 65);
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    position: absolute;
+    top:-50px;
+    top:0px;
+    left:50px;
+     
+}
+
+.animation{
+    animation: pop 0.9s linear;
+    visibility: visible;
+} 
+
+.fill-color{
+    background: rgb(161, 50, 65);
+}
+
+@keyframes pop {
+    100%{
+        transform: scale(1.7) rotate(-45deg);
+        opacity: 0;
+        
+    }
+    
+}
+
+
+
+
